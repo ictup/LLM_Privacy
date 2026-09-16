@@ -60,9 +60,3 @@ The strongest next direction is learned provenance and semantic-conflict models,
 privacy-validator calibration, adaptive end-to-end attacks, multiple model and
 retriever families, repeated stochastic runs, and independent evaluation.
 
-## Fit to the University of Turku Position
-
-The work directly addresses security hardening and automated vulnerability
-attack-and-defense for LLM systems. It provides a concrete starting point for doctoral
-research on secure retrieval, adversarial evidence, evaluation validity, and the
-interaction between RAG defenses and broader privacy-preserving methods.
